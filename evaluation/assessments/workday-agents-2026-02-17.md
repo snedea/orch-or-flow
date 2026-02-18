@@ -1,0 +1,85 @@
+# Evaluation: Workday Agents
+
+**Date**: 2026-02-17
+**Evaluated by**: Orchestration vs Flowise Evaluation Agent
+**Category**: HR/HCM
+
+---
+
+## Use Case Summary
+
+A conversational Workday assistant that uses LLM intent detection to route natural-language user questions to domain-expert agents for HCM Core, Payroll, and Navigation Basics. Users can ask questions about Workday processes, get step-by-step navigation instructions, and receive guidance on HR and payroll topics through an interactive chat interface.
+
+**Flow Structure:** Start (Chat) -> ConditionAgent "Detect User Intention" (scenarios: Navigation Basics, HCM Core, Payroll, + fallback) -> routes to specialized agents: Agent.NavigationBasics, Agent.HCM.Core, Agent.Payroll -> End
+
+**Node types:** Start, ConditionAgent, Agent (x3+)
+
+---
+
+## Scorecard
+
+| # | Criterion | Score | Rationale |
+|---|---|---|---|
+| 1 | **Decision Logic Type** | **F** | LLM classifies natural language questions into Workday functional domains |
+| 2 | **Data Nature** | **F** | Free-text Workday questions from users |
+| 3 | **Iteration Pattern** | **E** | Single-pass routing; no loops |
+| 4 | **Tool/Action Selection** | **F** | Agents can select tools at runtime (dateTime configured; knowledge stores available) |
+| 5 | **State & Memory** | **F** | All agents have memory for conversational continuity |
+| 6 | **Human-in-the-Loop** | **E** | No approval gates |
+| 7 | **Error Recovery** | **F** | LLM reasoning handles ambiguous queries; fallback scenario for unclear intent |
+| 8 | **Integration Scope** | **F** | Despite "Workday" in the name, this is AI-generated guidance, not API integration |
+| 9 | **Knowledge Retrieval (RAG)** | **N/A** | Document stores and vector embedding inputs available but not actively configured |
+| 10 | **Output Type** | **F** | Generated text: step-by-step navigation instructions, HR process guidance |
+| 11 | **User Interface** | **F** | Chat interface for interactive Workday Q&A |
+| 12 | **Multi-Agent Coordination** | **F** | Intent router delegates to 3+ domain-expert agents |
+| 13 | **Execution & Performance** | **F** | Designed for interactive conversational use |
+| 14 | **Governance & Auditability** | **F** | Advisory responses; non-deterministic by nature |
+| 15 | **Build & Maintain Complexity** | **F** | Prompt engineering for each domain agent (Navigation, HCM, Payroll) |
+
+---
+
+## Tally
+
+| Score | Count | Criteria |
+|---|---|---|
+| **F (Flowise)** | **12** | #1, #2, #4, #5, #7, #8, #10, #11, #12, #13, #14, #15 |
+| **O (Orchestration)** | **0** | -- |
+| **E (Either)** | **2** | #3, #6 |
+| **N/A** | **1** | #9 |
+
+---
+
+## Verdict: Strong Flowise Candidate (F = 12)
+
+Workday Agents is a **pure conversational AI assistant** and one of the strongest Flowise use cases in this evaluation set. Despite having "Workday" in its name, this flow does not perform Workday API integration -- it provides natural-language guidance about how to use Workday, making it fundamentally an AI reasoning task.
+
+### Why This Is Definitively Flowise
+
+- **Conversational by design** -- users ask free-text questions about Workday in a chat interface and receive contextual, multi-turn responses. This is the core Flowise interaction pattern.
+- **Intent classification requires LLM** -- determining whether "How do I change my direct deposit?" is a Payroll question, a Navigation question, or an HCM question requires semantic understanding.
+- **Generated instructional content** -- the output is step-by-step narrative guidance, not an API call or system action. An orchestration engine cannot generate prose.
+- **Domain-expert agents** -- each agent (Navigation, HCM, Payroll) has specialized prompts encoding domain knowledge about Workday processes and terminology.
+- **Memory-driven conversations** -- users can ask follow-up questions ("What about for international employees?") that require context from the previous exchange.
+
+### Why Orchestration Scores Zero
+
+This flow has no characteristics that favor orchestration:
+- No structured data processing
+- No batch iteration over datasets
+- No deterministic routing rules
+- No API integration
+- No SOX-compliance requirements
+- No high-throughput processing needs
+
+The two "Either" scores reflect neutral characteristics (no iteration pattern used, no HITL required) rather than orchestration strengths.
+
+### Production Enhancement Opportunities
+
+- **RAG integration** would be the highest-impact improvement -- connecting to Workday documentation, release notes, and knowledge base articles would ground responses in authoritative content rather than relying on the LLM's training data
+- **Workday API integration** could enable the agents to not just describe how to do something, but actually help perform the action (e.g., "Let me look up your current direct deposit settings")
+- **Additional domain agents** could be added for Recruiting, Learning, Compensation, and other Workday modules
+
+---
+
+*Generated by the Orchestration vs Flowise Evaluation Agent*
+*Context Foundry | 2026-02-17*
