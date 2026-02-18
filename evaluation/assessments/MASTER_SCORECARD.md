@@ -23,45 +23,45 @@
 
 | # | Flow | Category | O | F | E | N/A | Verdict |
 |---|------|----------|---|---|---|-----|---------|
-| 1 | Invoice Analyzer (Chatflow) | Finance | 9 | 1 | 3 | 1 | **Strong O** |
-| 2 | Employee Profile Sync | HR/HCM | 8 | 4 | 2 | 1 | **Strong O** |
-| 3 | Financial Audit Evidence Agent | Finance | 7 | 5 | 2 | 1 | **Hybrid (leaning O)** |
-| 4 | ServiceNow HCM Ticket Router | HR/HCM | 4 | 8 | 2 | 1 | **Hybrid (leaning F)** |
-| 5 | Sequential Invoice Chaining | Finance | 4 | 8 | 2 | 1 | **F** |
-| 6 | Document Classification & Filing | IT/Ops | 3 | 9 | 2 | 1 | **F** |
-| 7 | SmartSheets Issue Monitor | IT/Ops | 3 | 8 | 3 | 1 | **F** |
-| 8 | Workforce Deployment | IT/Ops | 3 | 8 | 3 | 1 | **F** |
-| 9 | Translator | General AI | 3 | 7 | 3 | 2 | **Borderline E/F** |
-| 10 | Structured Output | General AI | 2 | 8 | 3 | 2 | **F** |
-| 11 | SQL Agent | General AI | 2 | 9 | 2 | 2 | **F** |
-| 12 | Personalized Training Recs | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
-| 13 | DHL Operations | IT/Ops | 1 | 11 | 2 | 1 | **F** |
-| 14 | Enterprise Ops Command Center | IT/Ops | 1 | 11 | 2 | 1 | **F** |
-| 15 | FDM Worktag Coach | Finance | 0 | 13 | 2 | 0 | **Strong F** |
-| 16 | Workday FDM Query Router | Finance | 0 | 13 | 2 | 0 | **Strong F** |
-| 17 | PMO Budget Variance Deep Analyzer | Finance | 1 | 12 | 2 | 0 | **Strong F** |
-| 18 | PMO Agents (Router) | Finance | 1 | 12 | 2 | 0 | **Strong F** |
-| 19 | Succession Planning Orchestrator | HR/HCM | 0 | 11 | 3 | 1 | **Strong F** |
-| 20 | Internal Talent Mobility | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
-| 21 | Workday Agents | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
+| 1 | [Invoice Analyzer (Chatflow)](invoice-analyzer-chatflow-2026-02-17.md) | Finance | 9 | 1 | 3 | 1 | **Strong O** |
+| 2 | [Employee Profile Sync](employee-profile-sync-2026-02-17.md) | HR/HCM | 8 | 4 | 2 | 1 | **Strong O** |
+| 3 | [Financial Audit Evidence Agent](financial-audit-evidence-agent-2026-02-17.md) | Finance | 7 | 5 | 2 | 1 | **Hybrid (leaning O)** |
+| 4 | [ServiceNow HCM Ticket Router](servicenow-hcm-ticket-router-2026-02-17.md) | HR/HCM | 4 | 8 | 2 | 1 | **Hybrid (leaning F)** |
+| 5 | [Sequential Invoice Chaining](sequential-invoice-chaining-2026-02-17.md) | Finance | 4 | 8 | 2 | 1 | **F** |
+| 6 | [Document Classification & Filing](document-classification-filing-2026-02-17.md) | IT/Ops | 3 | 9 | 2 | 1 | **F** |
+| 7 | [SmartSheets Issue Monitor](smartsheets-issue-monitor-2026-02-17.md) | IT/Ops | 3 | 8 | 3 | 1 | **F** |
+| 8 | [Workforce Deployment](workforce-deployment-2026-02-17.md) | IT/Ops | 3 | 8 | 3 | 1 | **F** |
+| 9 | [Translator](translator-2026-02-17.md) | General AI | 3 | 7 | 3 | 2 | **Borderline E/F** |
+| 10 | [Structured Output](structured-output-2026-02-17.md) | General AI | 2 | 8 | 3 | 2 | **F** |
+| 11 | [SQL Agent](sql-agent-2026-02-17.md) | General AI | 2 | 9 | 2 | 2 | **F** |
+| 12 | [Personalized Training Recs](personalized-training-recommendations-2026-02-17.md) | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
+| 13 | [DHL Operations](dhl-operations-2026-02-17.md) | IT/Ops | 1 | 11 | 2 | 1 | **F** |
+| 14 | [Enterprise Ops Command Center](enterprise-ops-command-center-2026-02-17.md) | IT/Ops | 1 | 11 | 2 | 1 | **F** |
+| 15 | [FDM Worktag Coach](fdm-worktag-coach-2026-02-17.md) | Finance | 0 | 13 | 2 | 0 | **Strong F** |
+| 16 | [Workday FDM Query Router](workday-fdm-query-router-2026-02-17.md) | Finance | 0 | 13 | 2 | 0 | **Strong F** |
+| 17 | [PMO Budget Variance Deep Analyzer](pmo-budget-variance-deep-analyzer-2026-02-17.md) | Finance | 1 | 12 | 2 | 0 | **Strong F** |
+| 18 | [PMO Agents (Router)](pmo-agents-router-2026-02-17.md) | Finance | 1 | 12 | 2 | 0 | **Strong F** |
+| 19 | [Succession Planning Orchestrator](succession-planning-orchestrator-2026-02-17.md) | HR/HCM | 0 | 11 | 3 | 1 | **Strong F** |
+| 20 | [Internal Talent Mobility](internal-talent-mobility-workflow-2026-02-17.md) | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
+| 21 | [Workday Agents](workday-agents-2026-02-17.md) | HR/HCM | 0 | 12 | 2 | 1 | **Strong F** |
 | 22 | Example Batch Processing | General AI | 1 | 10 | 2 | 2 | **F** |
 | 23 | Example Looping Validation | General AI | 1 | 11 | 1 | 2 | **F** |
-| 24 | Flowise Builder | General AI | 1 | 10 | 2 | 2 | **F** |
-| 25 | Agentic RAG | General AI | 0 | 12 | 1 | 2 | **Strong F** |
-| 26 | Change and Adoption Agent | General AI | 0 | 11 | 2 | 2 | **F** |
-| 27 | My Email Reply Agent | General AI | 1 | 10 | 2 | 2 | **F** |
-| 28 | My Support Agent Team | General AI | 0 | 11 | 2 | 2 | **F** |
-| 29 | Simple Agent | General AI | 0 | 11 | 2 | 2 | **F** |
-| 30 | Simple RAG | General AI | 0 | 11 | 1 | 3 | **F** |
-| 31 | Supervisor Worker | General AI | 0 | 12 | 1 | 2 | **Strong F** |
-| 32 | Workplace Chat | General AI | 0 | 11 | 2 | 2 | **F** |
-| 33 | Customer Support Chatflow | General AI | 0 | 11 | 2 | 2 | **F** |
-| 34 | Deep Research AgentFlow | General AI | 0 | 14 | 0 | 1 | **Strong F** |
-| 35 | Research Agent Chatflow | General AI | 0 | 11 | 2 | 2 | **F** |
-| 36 | Software Dev Team | General AI | 0 | 12 | 1 | 2 | **Strong F** |
-| 37 | Smart Routing Customer Intent | General AI | 1 | 11 | 2 | 1 | **F** |
-| 38 | Vehicle Parking AgentFlow v2 | General AI | 1 | 11 | 2 | 1 | **F** |
-| 39 | Vehicle Parking Management | General AI | 1 | 11 | 2 | 1 | **F** |
+| 24 | [Flowise Builder](flowise-builder-2026-02-17.md) | General AI | 1 | 10 | 2 | 2 | **F** |
+| 25 | [Agentic RAG](agentic-rag-2026-02-17.md) | General AI | 0 | 12 | 1 | 2 | **Strong F** |
+| 26 | [Change and Adoption Agent](change-and-adoption-agent-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 27 | [My Email Reply Agent](my-email-reply-agent-2026-02-17.md) | General AI | 1 | 10 | 2 | 2 | **F** |
+| 28 | [My Support Agent Team](my-support-agent-team-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 29 | [Simple Agent](simple-agent-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 30 | [Simple RAG](simple-rag-2026-02-17.md) | General AI | 0 | 11 | 1 | 3 | **F** |
+| 31 | [Supervisor Worker](supervisor-worker-2026-02-17.md) | General AI | 0 | 12 | 1 | 2 | **Strong F** |
+| 32 | [Workplace Chat](workplace-chat-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 33 | [Customer Support Chatflow](customer-support-chatflow-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 34 | [Deep Research AgentFlow](deep-research-agentflow-2026-02-17.md) | General AI | 0 | 14 | 0 | 1 | **Strong F** |
+| 35 | [Research Agent Chatflow](research-agent-chatflow-2026-02-17.md) | General AI | 0 | 11 | 2 | 2 | **F** |
+| 36 | [Software Dev Team](software-dev-team-2026-02-17.md) | General AI | 0 | 12 | 1 | 2 | **Strong F** |
+| 37 | [Smart Routing Customer Intent](smart-routing-customer-intent-2026-02-17.md) | General AI | 1 | 11 | 2 | 1 | **F** |
+| 38 | [Vehicle Parking AgentFlow v2](vehicle-parking-agentflow-v2-2026-02-17.md) | General AI | 1 | 11 | 2 | 1 | **F** |
+| 39 | [Vehicle Parking Management](vehicle-parking-management-2026-02-17.md) | General AI | 1 | 11 | 2 | 1 | **F** |
 
 ---
 
@@ -71,12 +71,12 @@
 
 | Flow | O | F | E | N/A | Verdict |
 |------|---|---|---|-----|---------|
-| Succession Planning Orchestrator | 0 | 11 | 3 | 1 | Strong F |
-| Employee Profile Sync | 8 | 4 | 2 | 1 | **Strong O** |
-| Internal Talent Mobility | 0 | 12 | 2 | 1 | Strong F |
-| Personalized Training Recs | 0 | 12 | 2 | 1 | Strong F |
-| ServiceNow HCM Ticket Router | 4 | 8 | 2 | 1 | **Hybrid** |
-| Workday Agents | 0 | 12 | 2 | 1 | Strong F |
+| [Succession Planning Orchestrator](succession-planning-orchestrator-2026-02-17.md) | 0 | 11 | 3 | 1 | Strong F |
+| [Employee Profile Sync](employee-profile-sync-2026-02-17.md) | 8 | 4 | 2 | 1 | **Strong O** |
+| [Internal Talent Mobility](internal-talent-mobility-workflow-2026-02-17.md) | 0 | 12 | 2 | 1 | Strong F |
+| [Personalized Training Recs](personalized-training-recommendations-2026-02-17.md) | 0 | 12 | 2 | 1 | Strong F |
+| [ServiceNow HCM Ticket Router](servicenow-hcm-ticket-router-2026-02-17.md) | 4 | 8 | 2 | 1 | **Hybrid** |
+| [Workday Agents](workday-agents-2026-02-17.md) | 0 | 12 | 2 | 1 | Strong F |
 
 **Insight**: Employee Profile Sync is the clearest "wrong tool" case -- structured field-level data sync across systems is textbook orchestration. ServiceNow HCM routing is a genuine hybrid: LLM classification of unstructured tickets (Flowise) feeding into SLA-based queue routing (Orchestration).
 
@@ -84,13 +84,13 @@
 
 | Flow | O | F | E | N/A | Verdict |
 |------|---|---|---|-----|---------|
-| FDM Worktag Coach | 0 | 13 | 2 | 0 | Strong F |
-| PMO Budget Variance Deep Analyzer | 1 | 12 | 2 | 0 | Strong F |
-| Financial Audit Evidence Agent | 7 | 5 | 2 | 1 | **Hybrid (leaning O)** |
-| PMO Agents (Router) | 1 | 12 | 2 | 0 | Strong F |
-| Invoice Analyzer (Chatflow) | 9 | 1 | 3 | 1 | **Strong O** |
-| Workday FDM Query Router | 0 | 13 | 2 | 0 | Strong F |
-| Sequential Invoice Chaining | 4 | 8 | 2 | 1 | F |
+| [FDM Worktag Coach](fdm-worktag-coach-2026-02-17.md) | 0 | 13 | 2 | 0 | Strong F |
+| [PMO Budget Variance Deep Analyzer](pmo-budget-variance-deep-analyzer-2026-02-17.md) | 1 | 12 | 2 | 0 | Strong F |
+| [Financial Audit Evidence Agent](financial-audit-evidence-agent-2026-02-17.md) | 7 | 5 | 2 | 1 | **Hybrid (leaning O)** |
+| [PMO Agents (Router)](pmo-agents-router-2026-02-17.md) | 1 | 12 | 2 | 0 | Strong F |
+| [Invoice Analyzer (Chatflow)](invoice-analyzer-chatflow-2026-02-17.md) | 9 | 1 | 3 | 1 | **Strong O** |
+| [Workday FDM Query Router](workday-fdm-query-router-2026-02-17.md) | 0 | 13 | 2 | 0 | Strong F |
+| [Sequential Invoice Chaining](sequential-invoice-chaining-2026-02-17.md) | 4 | 8 | 2 | 1 | F |
 
 **Insight**: Invoice Analyzer uses LLM as a glorified OCR/parser -- Workday Document Intelligence or a deterministic parsing API would be more reliable and auditable. Financial Audit Evidence Agent generates "simulated" evidence via LLM, but production audit evidence must come from real Workday API data (deterministic, traceable).
 
@@ -98,11 +98,11 @@
 
 | Flow | O | F | E | N/A | Verdict |
 |------|---|---|---|-----|---------|
-| Document Classification & Filing | 3 | 9 | 2 | 1 | F |
-| DHL Operations | 1 | 11 | 2 | 1 | F |
-| Enterprise Ops Command Center | 1 | 11 | 2 | 1 | F |
-| SmartSheets Issue Monitor | 3 | 8 | 3 | 1 | F |
-| Workforce Deployment | 3 | 8 | 3 | 1 | F |
+| [Document Classification & Filing](document-classification-filing-2026-02-17.md) | 3 | 9 | 2 | 1 | F |
+| [DHL Operations](dhl-operations-2026-02-17.md) | 1 | 11 | 2 | 1 | F |
+| [Enterprise Ops Command Center](enterprise-ops-command-center-2026-02-17.md) | 1 | 11 | 2 | 1 | F |
+| [SmartSheets Issue Monitor](smartsheets-issue-monitor-2026-02-17.md) | 3 | 8 | 3 | 1 | F |
+| [Workforce Deployment](workforce-deployment-2026-02-17.md) | 3 | 8 | 3 | 1 | F |
 
 **Insight**: All 5 score as Flowise, but with honest tensions. SmartSheets monitoring has an API-polling core (Orchestration) wrapped in LLM analysis agents (Flowise). Workforce Deployment has well-established operations-research solver approaches, but this flow uses LLM-generated recommendations rather than algorithmic optimization.
 
@@ -112,25 +112,25 @@
 |------|---|---|---|-----|---------|
 | Example Batch Processing | 1 | 10 | 2 | 2 | F |
 | Example Looping Validation | 1 | 11 | 1 | 2 | F |
-| Flowise Builder | 1 | 10 | 2 | 2 | F |
-| Agentic RAG | 0 | 12 | 1 | 2 | Strong F |
-| Change and Adoption Agent | 0 | 11 | 2 | 2 | F |
-| My Email Reply Agent | 1 | 10 | 2 | 2 | F |
-| My Support Agent Team | 0 | 11 | 2 | 2 | F |
-| Simple Agent | 0 | 11 | 2 | 2 | F |
-| Simple RAG | 0 | 11 | 1 | 3 | F |
-| Structured Output | 2 | 8 | 3 | 2 | F |
-| Supervisor Worker | 0 | 12 | 1 | 2 | Strong F |
-| Translator | 3 | 7 | 3 | 2 | **Borderline E/F** |
-| Workplace Chat | 0 | 11 | 2 | 2 | F |
-| SQL Agent | 2 | 9 | 2 | 2 | F |
-| Customer Support Chatflow | 0 | 11 | 2 | 2 | F |
-| Deep Research AgentFlow | 0 | 14 | 0 | 1 | Strong F |
-| Research Agent Chatflow | 0 | 11 | 2 | 2 | F |
-| Software Dev Team | 0 | 12 | 1 | 2 | Strong F |
-| Smart Routing Customer Intent | 1 | 11 | 2 | 1 | F |
-| Vehicle Parking AgentFlow v2 | 1 | 11 | 2 | 1 | F |
-| Vehicle Parking Management | 1 | 11 | 2 | 1 | F |
+| [Flowise Builder](flowise-builder-2026-02-17.md) | 1 | 10 | 2 | 2 | F |
+| [Agentic RAG](agentic-rag-2026-02-17.md) | 0 | 12 | 1 | 2 | Strong F |
+| [Change and Adoption Agent](change-and-adoption-agent-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [My Email Reply Agent](my-email-reply-agent-2026-02-17.md) | 1 | 10 | 2 | 2 | F |
+| [My Support Agent Team](my-support-agent-team-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [Simple Agent](simple-agent-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [Simple RAG](simple-rag-2026-02-17.md) | 0 | 11 | 1 | 3 | F |
+| [Structured Output](structured-output-2026-02-17.md) | 2 | 8 | 3 | 2 | F |
+| [Supervisor Worker](supervisor-worker-2026-02-17.md) | 0 | 12 | 1 | 2 | Strong F |
+| [Translator](translator-2026-02-17.md) | 3 | 7 | 3 | 2 | **Borderline E/F** |
+| [Workplace Chat](workplace-chat-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [SQL Agent](sql-agent-2026-02-17.md) | 2 | 9 | 2 | 2 | F |
+| [Customer Support Chatflow](customer-support-chatflow-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [Deep Research AgentFlow](deep-research-agentflow-2026-02-17.md) | 0 | 14 | 0 | 1 | Strong F |
+| [Research Agent Chatflow](research-agent-chatflow-2026-02-17.md) | 0 | 11 | 2 | 2 | F |
+| [Software Dev Team](software-dev-team-2026-02-17.md) | 0 | 12 | 1 | 2 | Strong F |
+| [Smart Routing Customer Intent](smart-routing-customer-intent-2026-02-17.md) | 1 | 11 | 2 | 1 | F |
+| [Vehicle Parking AgentFlow v2](vehicle-parking-agentflow-v2-2026-02-17.md) | 1 | 11 | 2 | 1 | F |
+| [Vehicle Parking Management](vehicle-parking-management-2026-02-17.md) | 1 | 11 | 2 | 1 | F |
 
 **Insight**: All 21 General AI flows are Flowise-appropriate. None involve Workday-native APIs, SOX-auditable processes, or structured data transformations. The closest candidates for Orchestration are Translator (could use a translation API), Structured Output (if input were already structured), and SQL Agent (the schema-fetch step is orchestration-like).
 
